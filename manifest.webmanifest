@@ -1,0 +1,15 @@
+{
+  "name": "تیم پنج‌نفره من",
+  "short_name": "تیم پنج‌نفره",
+  "description": "پنج ایجنت فارسی که با هم کار می‌کنند و روی وب ۲۴ ساعته فعال‌اند.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "fa",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
